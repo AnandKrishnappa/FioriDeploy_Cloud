@@ -1,0 +1,33 @@
+{
+  "generationParameters": {
+    "generationDate": "Thu Oct 02 2025 04:20:18 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://sapes5.sapdevcenter.com/sap/opu/odata/sap/SEPMRA_PO_APV",
+    "appName": "fiori_demoapp",
+    "appTitle": "Purchase Order",
+    "appDescription": "Fiori app for Purchase Order",
+    "appNamespace": "fiori_app",
+    "ui5Theme": "sap_fiori_3",
+    "ui5Version": "1.84.14",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.0",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "SEPMRA_C_POAPV_PurOrd"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "to_Items"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
